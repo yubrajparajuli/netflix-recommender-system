@@ -1,0 +1,38 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.python-version
+
+# Data (too large for git)
+data/raw/
+data/interim/
+data/processed/
+
+# Models (too large for git - download separately)
+models/baseline/
+models/item_cf/
+models/svd/
+models/als/
+models/best_model/
+models/poster_cache.json
+
+# Environment variables (contains API keys)
+.env
+
+# Node
+frontend/netflix-clone/node_modules/
+frontend/netflix-clone/dist/
+frontend/netflix-clone/.vite/
+
+# Database
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# uv
+uv.lock

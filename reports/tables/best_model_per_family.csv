@@ -1,0 +1,5 @@
+family,notebook,model,rmse,notes
+Funk-SVD,07_als_experiments,funk_svd_e15,0.9242490162068988,"k=50, lr=0.005, reg=0.02, full test set"
+Item-CF,05_item_cf_experiments,item_cf_v2_with_bias,0.9415118257610934,"k=20, cosine similarity, bias corrected, sample=5000"
+SVD,06_svd_experiments,svd_k60,0.9536179524990817,"latent factors k=60, sample=5000"
+Baseline,04_baseline_model,global_mean_plus_bias,0.9951,user_bias + item_bias added

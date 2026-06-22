@@ -1,0 +1,21 @@
+baseline:
+  type: global_mean_plus_bias
+
+item_cf:
+  k_neighbors: 20
+  similarity_metric: cosine
+
+svd:
+  k: 60
+  method: scipy_svds
+
+funk_svd:
+  k: 50
+  epochs: 15
+  learning_rate: 0.005
+  regularization: 0.02
+
+best_model:
+  name: funk_svd
+  path: models/best_model/model.pkl
+  test_rmse: 0.9242

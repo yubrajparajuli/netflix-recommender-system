@@ -1,0 +1,27 @@
+raw:
+  data_dir: data/raw
+  combined_data_files:
+    - combined_data_1.txt
+    - combined_data_2.txt
+    - combined_data_3.txt
+    - combined_data_4.txt
+  movie_titles_file: movie_titles.csv
+  probe_file: probe.txt
+  qualifying_file: qualifying.txt
+
+processed:
+  processed_dir: data/processed
+  train_file: train.parquet
+  test_file: test.parquet
+  movies_file: movies.parquet
+
+interim:
+  interim_dir: data/interim
+  ratings_file: ratings.parquet
+
+dataset_stats:
+  n_users: 480189
+  n_movies: 17770
+  n_ratings: 100480507
+  n_train: 99072112
+  n_test: 1408395

@@ -1,0 +1,10 @@
+data/raw/
+data/interim/
+notebooks/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/netflix-clone/node_modules/
+frontend/netflix-clone/.vite/
+*.db

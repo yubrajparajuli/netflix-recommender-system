@@ -1,0 +1,16 @@
+notebook,model,rmse,notes
+07_als_experiments,funk_svd_e10,0.9344292150799908,"k=50, lr=0.005, reg=0.02, full test set"
+05_item_cf_experiments,item_cf_v2_with_bias,0.9415118257610934,"k=20, cosine similarity, bias corrected, sample=5000"
+06_svd_experiments,svd_k20,0.958116211148772,"latent factors k=20, sample=5000"
+04_baseline_model,global_mean,1.1296,predict same mean for all
+04_baseline_model,global_mean_plus_bias,0.9951,user_bias + item_bias added
+07_als_experiments,funk_svd_e5,0.9568485633390524,"k=50, lr=0.005, reg=0.02, full test set"
+07_als_experiments,funk_svd_e15,0.9242490162068988,"k=50, lr=0.005, reg=0.02, full test set"
+06_svd_experiments,svd_k30,0.95620750852284,"latent factors k=30, sample=5000"
+06_svd_experiments,svd_k100,0.9554614036063163,"latent factors k=100, sample=5000"
+06_svd_experiments,svd_k40,0.9540940311637613,"latent factors k=40, sample=5000"
+06_svd_experiments,svd_k60,0.9536179524990817,"latent factors k=60, sample=5000"
+06_svd_experiments,svd_k50,0.954623641363656,"latent factors k=50, sample=5000"
+06_svd_experiments,svd_k10,0.9608570160894527,"latent factors k=10, sample=5000"
+05_item_cf_experiments,item_cf_v1_no_bias,0.9967,"k=20, cosine similarity, sample=5000"
+06_svd_experiments,svd_k75,0.9549059795441251,"latent factors k=75, sample=5000"

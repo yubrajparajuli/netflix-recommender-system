@@ -1,0 +1,11 @@
+results_file: experiments/results.csv
+
+evaluation:
+  metric: rmse
+  test_sample_sizes:
+    item_cf: 5000
+    svd: 5000
+    baseline: full
+    funk_svd: full
+
+random_seed: 42

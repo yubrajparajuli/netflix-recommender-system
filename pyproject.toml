@@ -1,0 +1,41 @@
+[project]
+name = "netflix-recommender-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "fastapi>=0.137.2",
+    "implicit>=0.7.3",
+    "ipykernel>=7.3.0",
+    "jupyter>=1.1.1",
+    "matplotlib>=3.11.0",
+    "nbformat>=5.10.4",
+    "numba>=0.65.1",
+    "numpy>=2.4.6",
+    "pandas>=3.0.3",
+    "passlib>=1.7.4",
+    "plotly>=6.8.0",
+    "polars>=1.41.2",
+    "pyarrow>=24.0.0",
+    "pydantic[email]>=2.13.4",
+    "python-dotenv>=1.2.2",
+    "python-jose>=3.5.0",
+    "pyyaml>=6.0.3",
+    "requests>=2.34.2",
+    "rich>=15.0.0",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "sqlalchemy>=2.0.51",
+    "tqdm>=4.68.3",
+    "uvicorn>=0.49.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.5.1",
+    "pytest>=9.1.0",
+    "ruff>=0.15.18",
+]
