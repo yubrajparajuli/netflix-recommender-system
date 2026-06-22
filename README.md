@@ -106,48 +106,6 @@ Docker Compose (backend + frontend)
 
 ---
 
-## Project Structure
-
-netflix-recommender-system/
-
-├── notebooks/ # 9 Jupyter notebooks (data understanding → final model)
-
-├── src/ # Production Python package
-
-│ ├── data/ # Parser, preprocessor, validator, splitter
-
-│ ├── models/ # Baseline, Item-CF, SVD, Funk-SVD classes
-
-│ ├── evaluation/ # RMSE, MAE, evaluator
-
-│ ├── recommender/ # Recommendation generator
-
-│ └── utils/ # Constants, helpers
-
-├── api/ # FastAPI backend
-
-│ ├── routes/ # Auth, movies, recommendations, ratings, profiles
-
-│ ├── schemas/ # Pydantic response models
-
-│ └── middleware/ # CORS
-
-├── frontend/ # React Netflix-clone UI
-
-│ └── netflix-clone/ # Vite + React + Tailwind
-
-├── tests/ # 13 unit tests (pytest)
-
-├── configs/ # YAML configs (data, model, experiment)
-
-├── experiments/ # results.csv tracking all 15 experiments
-
-├── Dockerfile # Backend container
-
-└── docker-compose.yml # Full stack orchestration
-
----
-
 ## Tech Stack
 
 **ML/Data:** Polars · PyArrow · NumPy · SciPy · Scikit-learn · Numba · Implicit
