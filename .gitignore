@@ -6,23 +6,25 @@ __pycache__/
 .pytest_cache/
 .python-version
 
-# Data (too large for git)
+# Data 
 data/raw/
 data/interim/
 data/processed/
 
-# Models (too large for git - download separately)
-models/baseline/
-models/item_cf/
-models/svd/
-models/als/
-models/best_model/
+# Models 
+models/**/*.pkl
+models/**/*.npz
 models/poster_cache.json
 
-# Environment variables (contains API keys)
+# Environment variables 
 .env
 
-# Node
+# Node 
+frontend/node_modules/
+frontend/package.json
+frontend/package-lock.json
+
+# Node - actual frontend
 frontend/netflix-clone/node_modules/
 frontend/netflix-clone/dist/
 frontend/netflix-clone/.vite/
@@ -33,6 +35,3 @@ frontend/netflix-clone/.vite/
 # OS
 .DS_Store
 Thumbs.db
-
-# uv
-uv.lock

@@ -1,10 +1,42 @@
+# Git
+
+.git/
+.gitignore
+
+# Environment
+
+.env
+
+# Python
+
+.venv/
+**pycache**/
+_.pyc
+_.pyo
+.pytest_cache/
+.python-version
+
+# Data
+
 data/raw/
 data/interim/
+data/processed/
+
+# Models
+
+models/
+
 notebooks/
-.venv/
-__pycache__/
-*.pyc
-.pytest_cache/
-frontend/netflix-clone/node_modules/
-frontend/netflix-clone/.vite/
-*.db
+tests/
+experiments/
+reports/
+README.md
+LICENSE
+
+# Frontends
+
+frontend/
+
+# Database
+
+\*.db

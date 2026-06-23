@@ -1,0 +1,20 @@
+{
+  "model_type": "Funk-SVD (SGD-based Matrix Factorization)",
+  "source_file": "models/als/funk_svd_k50_e15.pkl",
+  "hyperparameters": {
+    "k": 50,
+    "epochs": 15,
+    "learning_rate": 0.005,
+    "regularization": 0.02
+  },
+  "test_rmse": 0.9242,
+  "evaluated_on": "full test set, 1408395 samples",
+  "selected_from_notebook": "09_final_model_selection.ipynb",
+  "comparison": {
+    "baseline_global_mean": 1.1296,
+    "baseline_mean_plus_bias": 0.9951,
+    "item_cf_v2": 0.9415,
+    "svd_k60": 0.9536,
+    "funk_svd_k50_e15": 0.9242
+  }
+}
