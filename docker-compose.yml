@@ -1,8 +1,6 @@
 services:
   backend:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: yubraj101/netfllix-backend:latest
     container_name: netfllix-backend
     ports:
       - "8000:8000"
@@ -14,11 +12,7 @@ services:
     restart: unless-stopped
 
   frontend:
-    build:
-      context: ./frontend/netflix-clone
-      dockerfile: Dockerfile
-      args:
-        - VITE_API_URL=http://localhost:8000
+    image: yubraj101/netfllix-frontend:latest
     container_name: netfllix-frontend
     ports:
       - "80:80"
